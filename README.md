@@ -2,6 +2,8 @@
 
 I'm a self-taught full-stack developer based in Cairo. I build and ship products end to end, from database and API to web, mobile and desktop clients. Six of them are live today.
 
+**Portfolio and CV:** [abdulkabiraliyu.web.app](https://abdulkabiraliyu.web.app)
+
 **Stack:** Next.js · React · TypeScript · Flutter · FastAPI · Supabase · PostgreSQL · Prisma · Astro · Docker
 
 **Open to remote full-stack roles.**
@@ -23,4 +25,4 @@ I'm a self-taught full-stack developer based in Cairo. I build and ship products
 
 #### Contact
 
-[LinkedIn](https://www.linkedin.com/in/aliyu-abdulkabir/) · [abdulkabiraliyu@gmail.com](mailto:abdulkabiraliyu@gmail.com)
+[Portfolio](https://abdulkabiraliyu.web.app) · [LinkedIn](https://www.linkedin.com/in/aliyu-abdulkabir/) · [abdulkabiraliyu@gmail.com](mailto:abdulkabiraliyu@gmail.com)
